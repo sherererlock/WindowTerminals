@@ -1,0 +1,147 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": 
+    [
+        {
+            "command": 
+            {
+                "action": "newTab",
+                "profile": "Claude Code",
+                "startingDirectory": "E:\\workspace\\GitRepository\\ClaudeCodeUse"
+            },
+            "id": "User.openClaudeTab"
+        },
+        {
+            "command": 
+            {
+                "action": "newTab",
+                "profile": "Openclaw logs",
+                "commandline": "wsl.exe -d Ubuntu-22.04 -- bash -lic \"openclaw logs --follow\"",
+                "tabTitle": "Openclaw logs",
+                "suppressApplicationTitle": true
+            },
+            "id": "User.openOpenclawLogTab"
+        },
+        {
+            "command": 
+            {
+                "action": "newTab",
+                "profile": "Ubuntu 22.04.5 LTS",
+                "commandline": "wsl.exe -d Ubuntu-22.04 -- bash -lic \"openclaw gateway restart && openclaw tui\"",
+            },
+            "id": "User.openUbuntuTab"
+        }
+    ],
+    "centerOnLaunch": true,
+    "compatibility.allowHeadless": true,
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "initialCols": 240,
+    "initialRows": 60,
+    "keybindings": 
+    [
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        },
+        {
+            "id": "User.openClaudeTab",
+            "keys": "alt+c"
+        },
+        {
+            "id": "User.openUbuntuTab",
+            "keys": "alt+u"
+        },
+        {
+            "id": "User.openOpenclawLogTab",
+            "keys": "alt+l"
+        }
+    ],
+    "newTabMenu": 
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": {},
+        "list": 
+        [
+            {
+                "commandline": "cmd.exe /c claude",
+                "guid": "{c1a0d3e0-1111-2222-3333-444444444444}",
+                "hidden": false,
+                "icon": "\u26a1",
+                "name": "Claude Code",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "\u547d\u4ee4\u63d0\u793a\u7b26"
+            },
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{72779771-f2a1-5f71-8806-27fc6592e574}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{376736db-6116-5f36-a259-86376f6fabcd}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{17b19992-54c7-5c6c-ab42-dc68342a4bbb}",
+                "hidden": false,
+                "name": "Ubuntu-22.04",
+                "source": "Microsoft.WSL"
+            },
+            {
+                "guid": "{16208362-94fc-5b1f-a491-5b2624d5ab56}",
+                "hidden": true,
+                "name": "Visual Studio Debug Console",
+                "source": "VSDebugConsole"
+            },
+            {
+                "guid": "{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}",
+                "hidden": false,
+                "name": "Ubuntu 22.04.5 LTS",
+                "source": "CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc"
+            }
+        ]
+    },
+    "schemes": [],
+    "themes": []
+}
